@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500/30 selection:text-blue-200 overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-slate-900/75 backdrop-blur-md border border-white/5 shadow-xl;
+  }
+  
+  .glass-premium {
+    @apply bg-gradient-to-br from-slate-800/60 to-slate-950/80 backdrop-blur-lg border border-white/10 shadow-2xl;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+  }
+
+  .shadow-glow {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+  }
+}
+
+/* Custom laser scanning animations and scrolling bars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-950;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-800 rounded-full hover:bg-slate-700;
+}
